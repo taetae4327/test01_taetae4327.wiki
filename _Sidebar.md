@@ -1,0 +1,1 @@
+![hard](https://www.leagueoflegends.com/static/assassin-274505553bc587b136d47a798fe4e456.jpg)
